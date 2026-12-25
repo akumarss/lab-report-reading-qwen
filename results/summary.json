@@ -1,0 +1,46 @@
+{
+  "pages": 76,
+  "right_before": 41,
+  "right_after": 66,
+  "fixed": 26,
+  "broken": 1,
+  "clean_json_before": 0,
+  "clean_json_after": 75,
+  "by_trap": {
+    "india": {
+      "pages": 24,
+      "right_before": 16,
+      "right_after": 20
+    },
+    "previous": {
+      "pages": 10,
+      "right_before": 7,
+      "right_after": 10
+    },
+    "dates": {
+      "pages": 10,
+      "right_before": 6,
+      "right_after": 9
+    },
+    "change": {
+      "pages": 8,
+      "right_before": 3,
+      "right_after": 6
+    },
+    "pending": {
+      "pages": 8,
+      "right_before": 0,
+      "right_after": 5
+    },
+    "names": {
+      "pages": 10,
+      "right_before": 3,
+      "right_after": 10
+    },
+    "public": {
+      "pages": 6,
+      "right_before": 6,
+      "right_after": 6
+    }
+  }
+}

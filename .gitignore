@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store
+.env
+
+# Never commit real reports, tokens or full-size training files
+kaggle.json
+data/private/
+**/checkpoints/
+*.pt
+*.pth
+tokenizer.json

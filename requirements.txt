@@ -1,0 +1,5 @@
+# Only for the scripts in src/ and the tests. The notebooks install their own packages.
+numpy
+pillow
+opencv-python-headless
+matplotlib
